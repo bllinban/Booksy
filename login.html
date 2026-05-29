@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOOKSY - Вхід в акаунт</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="page">
+
+    <header class="header">
+      <div class="header-top">
+        <a href="index.html" class="logo"><span class="logo-text">BOOKSY</span></a>
+
+        <form class="search">
+          <input type="text" placeholder="Пошук" />
+          <button type="submit" aria-label="Пошук">
+            <span>⌕</span>
+          </button>
+        </form>
+
+        <div class="header-actions">
+
+  <a href="#" class="action">
+    <i class="fa-regular fa-user icon"></i>
+    <span>Акаунт</span>
+  </a>
+
+  <a href="#" class="action active">
+    <i class="fa-solid fa-heart icon heart"></i>
+    <span>Бажання</span>
+  </a>
+
+  <a href="#" class="action">
+    <i class="fa-solid fa-bag-shopping icon"></i>
+    <span>Кошик:(0₴)</span>
+  </a>
+
+</div>
+
+      </div>
+
+      <nav class="nav">
+        <a href="index.html#week-publisher">Видавництво Тижня</a>
+        <span></span>
+        <a href="index.html#top-categories">Топ Категорії</a>
+        <span></span>
+        <a href="index.html#new-releases">Нові Релізи</a>
+        <span></span>
+        <a href="index.html#preorder">Новинки</a>
+        <span></span>
+        <a href="index.html#contacts">Контакти</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="intro">
+        <div class="intro-text">
+          <h1>BOOKSY</h1>
+          <p class="subtitle">Твій світ книг</p>
+          <p class="description">
+            Увійдіть у свій акаунт, щоб переглядати<br>
+            історію замовлень, зберігати улюблені книги<br>
+            та отримувати персональні рекомендації.
+          </p>
+        </div>
+
+        <div class="books-image">
+          <img src="images/books.png" alt="Книги BOOKSY" />
+        </div>
+      </section>
+
+      <section class="login-card">
+        <h2>Вхід в акаунт</h2>
+
+        <div class="decor">
+          <span></span>
+          <span class="decor-heart">♥</span>
+          <span></span>
+        </div>
+
+        <form class="login-form">
+          <label for="email">Email</label>
+          <input 
+            type="email" 
+            id="email" 
+            placeholder="Введіть вашу електронну пошту"
+          />
+
+          <label for="password">Пароль</label>
+          <input 
+            type="password" 
+            id="password" 
+            placeholder="Введіть ваш пароль"
+          />
+
+          <div class="form-row">
+            <label class="remember">
+              <input type="checkbox" />
+              <span>Запам’ятати мене</span>
+            </label>
+
+            <a href="#" class="forgot">Забули пароль?</a>
+          </div>
+
+          <button type="submit" class="login-btn">
+            Увійти <span>→</span>
+          </button>
+
+          <div class="divider">
+            <span></span>
+            <p>або</p>
+            <span></span>
+          </div>
+
+          <button type="button" class="google-btn">
+            <span class="google-icon">G</span>
+            Увійти через Google
+          </button>
+        </form>
+
+        <div class="register">
+          <p>Ще немає акаунту?</p>
+          <a href="#">Зареєструватися</a>
+        </div>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>
